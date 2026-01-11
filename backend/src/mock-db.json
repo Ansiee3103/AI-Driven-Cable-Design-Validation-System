@@ -1,0 +1,32 @@
+[
+  {
+    "id": "CASE-1",
+    "standard": "IEC 60502-1",
+    "voltage": "0.6/1 kV",
+    "conductor_material": "Cu",
+    "conductor_class": "Class 2",
+    "csa": 10,
+    "insulation_material": "PVC",
+    "insulation_thickness": 1.0
+  },
+  {
+    "id": "CASE-2",
+    "standard": "IEC 60502-1",
+    "voltage": "0.6/1 kV",
+    "conductor_material": "Cu",
+    "conductor_class": "Class 2",
+    "csa": 16,
+    "insulation_material": "PVC",
+    "insulation_thickness": 0.9
+  },
+  {
+    "id": "CASE-3",
+    "standard": "IEC 60502-1",
+    "voltage": "0.6/1 kV",
+    "conductor_material": "Cu",
+    "conductor_class": "Class 2",
+    "csa": 10,
+    "insulation_material": "PVC",
+    "insulation_thickness": 0.5
+  }
+]
